@@ -1,0 +1,28 @@
+path: .gitignore
+# Project:MPEGTS-Docker-Pipeline Component:GitIgnore Version:v0.0.1
+.env
+*.db*
+dist/
+export_data/
+index/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.envrc
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+node_modules/
+coverage/
+.mypy_cache/
+.pytest_cache/
+
